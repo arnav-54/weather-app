@@ -24,21 +24,3 @@ This app allows users to search for real-time weather information of any city us
 
 ---
 
-weather-app/
-├── public/
-├── src/
-│ ├── assets/
-│ │ ├── clear.png
-│ │ ├── cloud.png
-│ │ ├── drizzle.png
-│ │ ├── rain.png
-│ │ ├── snow.png
-│ │ ├── humidity.png
-│ │ └── wind.png
-│ ├── components/
-│ │ └── Weather.jsx
-│ ├── App.jsx
-│ ├── Weather.css
-│ └── index.js
-├── .env
-└── package.json
